@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#00CCFF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00FF88;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#0066FF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00FF88;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Cercle de fond (optionnel, comme un badge) -->
+  <circle cx="250" cy="220" r="140" fill="none" stroke="url(#gradient)" stroke-width="4" opacity="0.3"/>
+
+  <!-- A stylisé moderne -->
+  <!-- Barre oblique gauche -->
+  <polygon points="250,60 220,60 160,300 190,300" fill="url(#gradient2)" />
+  <!-- Barre oblique droite -->
+  <polygon points="250,60 280,60 340,300 310,300" fill="url(#gradient)" />
+
+  <!-- Barre horizontale du A (effet coupé moderne) -->
+  <rect x="200" y="200" width="100" height="18" rx="4" fill="url(#gradient2)" />
+
+  <!-- Effet de relief / ombre légère -->
+  <polygon points="250,60 220,60 160,300 190,300" fill="white" opacity="0.15" transform="translate(2,2)"/>
+
+  <!-- Nom de l'application -->
+  <text x="250" y="410" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="52" font-weight="700" text-anchor="middle" fill="url(#gradient2)" letter-spacing="4">
+    Act Ai
+  </text>
+
+  <!-- Petit tagline ou effet décoratif -->
+  <line x1="180" y1="430" x2="320" y2="430" stroke="url(#gradient)" stroke-width="2" opacity="0.5"/>
+</svg>
